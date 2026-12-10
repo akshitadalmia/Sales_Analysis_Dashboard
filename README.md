@@ -120,8 +120,10 @@ The dashboard can be further enhanced with advanced analytics and additional bus
 5. Refresh the data if required.
 6. Explore the interactive dashboard and its visualisations.
 
+## Screenshots / Demos
 
-
+Show what the dashboard looks like: 
+Example: ![Dashboard_Preview](https://github.com/akshitadalmia/Sales_Analysis_Dashboard/blob/master/Snapshot%20of%20Dashboard.PNG)
 ---
 
 ⭐ If you find this project useful, consider giving this repository a star!
